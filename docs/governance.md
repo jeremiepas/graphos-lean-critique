@@ -59,6 +59,13 @@ the affected version (`graphos_lean_critique_semver()` output or the release
 tag), the ABI version, and a minimal reproducer. Security reports follow
 [`SECURITY.md`](../SECURITY.md) instead of the public tracker.
 
+The issue forms in `.github/ISSUE_TEMPLATE/` enforce this: the bug report
+requires the release, the ABI version (library and header), the artifact and
+a reproducer; the ABI change proposal requires the SemVer class of the change,
+the header diff, the gating theorem and fixtures, and the downstream impact.
+Blank issues are disabled and security reports are routed to the private
+advisory form.
+
 ## Change review
 
 - `main` is protected: changes land through pull requests.

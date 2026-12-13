@@ -63,8 +63,8 @@ The issue forms in `.github/ISSUE_TEMPLATE/` enforce this: the bug report
 requires the release, the ABI version (library and header), the artifact and
 a reproducer; the ABI change proposal requires the SemVer class of the change,
 the header diff, the gating theorem and fixtures, and the downstream impact.
-Blank issues are disabled and security reports are routed to the private
-advisory form.
+Blank issues are disabled and the security contact link points to
+[`SECURITY.md`](../SECURITY.md).
 
 ## Change review
 

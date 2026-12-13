@@ -24,4 +24,4 @@ relevant classes of issue are:
 
 ## Supported versions
 
-Only the latest release line receives fixes; ABI v0 (0.1.x) is supported.
+Only the latest release line receives fixes; ABI v0 (0.2.x) is supported.

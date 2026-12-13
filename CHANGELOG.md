@@ -12,8 +12,9 @@ with the ABI policy in [`docs/governance.md`](docs/governance.md).
 - Issue forms (`.github/ISSUE_TEMPLATE/`): a bug report that requires the
   release, the ABI version, the artifact and a reproducer, and an ABI change
   proposal that requires the SemVer class, the header diff, the gating
-  theorem and the downstream impact. Blank issues are disabled; security
-  reports go to the private advisory form. No ABI impact.
+  theorem and the downstream impact. Blank issues are disabled; the security
+  contact link points to `SECURITY.md`. `SECURITY.md` names 0.2.x as the
+  supported line. No ABI impact.
 
 ## [0.2.1] - 2026-11-24
 

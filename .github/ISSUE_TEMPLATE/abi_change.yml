@@ -1,6 +1,6 @@
 name: ABI change proposal
 description: Propose a new entry point, a deprecation, or an ABI-breaking change.
-labels: ["abi"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:

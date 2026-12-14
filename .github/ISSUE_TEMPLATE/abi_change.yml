@@ -1,0 +1,43 @@
+name: ABI change proposal
+description: Propose a new entry point, a deprecation, or an ABI-breaking change.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read docs/governance.md first: additive changes are a MINOR release,
+        changed meaning or removed symbols are a MAJOR release with an ABI
+        version bump, and a deprecated symbol keeps working for at least one
+        MINOR release.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - additive (new entry point / macro / optional out-parameter) — MINOR
+        - deprecation (announce now, remove in the next MAJOR)
+        - breaking (changed meaning, signature or normalisation) — MAJOR + ABI bump
+    validations:
+      required: true
+  - type: textarea
+    id: surface
+    attributes:
+      label: Proposed header change
+      description: The declarations as they would appear in include/graphos_lean_critique.h.
+      render: c
+    validations:
+      required: true
+  - type: textarea
+    id: obligations
+    attributes:
+      label: Spec theorem and fixtures
+      description: The theorem and the `#guard` fixtures that will gate the new or changed predicate.
+    validations:
+      required: true
+  - type: textarea
+    id: consumers
+    attributes:
+      label: Downstream impact
+      description: What the Graphos adapter (or another consumer) must change, and how its parity suite covers it.
+    validations:
+      required: true

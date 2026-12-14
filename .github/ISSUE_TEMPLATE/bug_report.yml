@@ -1,0 +1,50 @@
+name: Bug report
+description: A wrong score, a link failure or a version mismatch in a released library.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security issues go through the private process in SECURITY.md, not here.
+        See docs/governance.md ("Issue tracker") for what a report needs.
+  - type: input
+    id: version
+    attributes:
+      label: Release
+      description: The release tag, or the output of `graphos_lean_critique_semver()` (packed SemVer, e.g. 201 for 0.2.1).
+      placeholder: v0.2.1
+    validations:
+      required: true
+  - type: input
+    id: abi
+    attributes:
+      label: ABI version
+      description: The output of `graphos_lean_critique_abi_version()` and the `GRAPHOS_LEAN_CRITIQUE_ABI_VERSION` you compiled against.
+      placeholder: "library 0, header 0"
+    validations:
+      required: true
+  - type: dropdown
+    id: artifact
+    attributes:
+      label: Artifact
+      options:
+        - release bundle (libgraphoslean.a)
+        - release bundle (libgraphoslean.so)
+        - built from source (make)
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and architecture, C compiler or GHC version, Lean toolchain if built from source.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducer
+    attributes:
+      label: Minimal reproducer
+      description: The call(s) and arguments, the result you got and the result the contract (docs/abi.md) gives.
+      render: c
+    validations:
+      required: true
